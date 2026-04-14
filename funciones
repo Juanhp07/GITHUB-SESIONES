@@ -1,0 +1,20 @@
+def suma(number_1, number_2):
+   return number_1 + number_2
+
+def suma2(n1 : int, n2 : int)-> int:
+    return n1+n2
+
+def suma3(n1 : int=0 , n2=3)-> int:
+    return n1+n2
+
+print(suma(2,3))
+print(suma2(2,3))
+print(suma3(2))
+
+def spam():
+    global eggs  # Declare that we're modifying the global variable
+    eggs = 'spam'  # This changes the global variable
+
+eggs = 'global'
+spam()  # Function modifies global variable
+print(eggs)  # Prints 'spam', not 'global'
